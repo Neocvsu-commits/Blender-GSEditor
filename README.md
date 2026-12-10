@@ -1,4 +1,8 @@
-# GS Editor v1.8.3
+# GS Editor v1.8.4
+
+v1.8.4 修复 PLY 导出保存窗口不显示「坐标轴」设置的问题。PLY 的保存窗口右侧现在和其他导出格式一样提供「Y 轴朝上（网页兼容 / glTF）」与「Z 轴朝上（LCC 标准 / Blender）」，保存时即可确认轴向；此前只能先在导出齿轮中改好，保存窗口显示为“无属性”。
+
+2026-12-10 定向检查：Windows Blender 5.3 中 PLY 导出操作符的保存窗口绘制包含坐标轴选项；两种轴向各导出一次，Y-up 写出 (x, z, −y)，Z-up 原样写出，文件内容与原有转换一致。
 
 v1.8.3 优化大点云选择：同一视角下复用屏幕投影、表面筛选和空间索引，减少重复起笔与工具切换的等待；长套索和多边形只对跨越各边高度范围的点计算交点。保持全部点与完整轮廓，选区仍与 Blender 原生选择共用；视角、模型位置或可见性变化会使缓存失效，撤销和加载文件时清理缓存。
 
@@ -57,16 +61,16 @@ Blender 4.2+ 的高斯泼溅（3DGS）工具：LTS 版提供**建模参考显示
 
 用于清理扫描数据：选择并擦除多余高斯点，或通过还原笔刷找回误删的区域。
 
-`Blender 4.2+ / 原生编辑 5.3+` · `v1.8.3` · `GPL-3.0-or-later` · 基于 [Gaussian Splat Patch](https://github.com/timfennell/blender-splat-patch) 0.1.15
+`Blender 4.2+ / 原生编辑 5.3+` · `v1.8.4` · `GPL-3.0-or-later` · 基于 [Gaussian Splat Patch](https://github.com/timfennell/blender-splat-patch) 0.1.15
 
 > Blender add-on for editing Gaussian splat point clouds: select, erase, restore, and export in multiple formats.
 
 ## 安装
 
-从 [v1.8.3 Release](https://github.com/Neocvsu-commits/Blender-GSEditor/releases/tag/v1.8.3) 按操作系统下载安装包：
+从 [v1.8.4 Release](https://github.com/Neocvsu-commits/Blender-GSEditor/releases/tag/v1.8.4) 按操作系统下载安装包：
 
-- Windows：[gs_editor-1.8.3-windows.zip](https://github.com/Neocvsu-commits/Blender-GSEditor/releases/download/v1.8.3/gs_editor-1.8.3-windows.zip)
-- macOS：[gs_editor-1.8.3-macos.zip](https://github.com/Neocvsu-commits/Blender-GSEditor/releases/download/v1.8.3/gs_editor-1.8.3-macos.zip)
+- Windows：[gs_editor-1.8.4-windows.zip](https://github.com/Neocvsu-commits/Blender-GSEditor/releases/download/v1.8.4/gs_editor-1.8.4-windows.zip)
+- macOS：[gs_editor-1.8.4-macos.zip](https://github.com/Neocvsu-commits/Blender-GSEditor/releases/download/v1.8.4/gs_editor-1.8.4-macos.zip)
 
 两个安装包包含相同的跨平台源码与 Windows x64 / Apple Silicon WebP 编码器，文件名后缀便于按平台分发。Blender 4.2+ 可用建模参考模式，原生高斯编辑及多格式导出要求 5.3+。Windows 4.2.22 与 5.3 Beta 已做对应功能检查；4.5 LTS 与 macOS（目标为 Apple 芯片）尚未实测，不承诺相同显示性能。
 

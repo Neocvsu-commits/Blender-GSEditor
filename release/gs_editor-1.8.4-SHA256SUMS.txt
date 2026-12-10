@@ -1,0 +1,2 @@
+026c7ad8758e04e36a4afc71a5501c55475b78ba7ae555b96386f9c0811ccae1  gs_editor-1.8.4-windows.zip
+026c7ad8758e04e36a4afc71a5501c55475b78ba7ae555b96386f9c0811ccae1  gs_editor-1.8.4-macos.zip

@@ -671,6 +671,10 @@ class GSE_OT_export_ply(bpy.types.Operator, ExportHelper):
         STATE["running"] = False
         return ExportHelper.invoke(self, context, event)
 
+    def draw(self, context):
+        # 保存窗口里也要能改坐标轴，和其他导出格式一致
+        self.layout.prop(context.scene.gse, 'export_up_axis')
+
     def execute(self, context):
         obj = active_splats(context)
         STATE["running"] = False
